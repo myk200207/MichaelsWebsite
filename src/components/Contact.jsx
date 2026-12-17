@@ -3,14 +3,15 @@ import emailjs from '@emailjs/browser';
 
 const Contact = () => {
   const form = useRef();
- const [error, setError] = useState("");
+  const [error, setError] = useState("");
+  const [success, setSuccess] = useState("");
 
 
   const sendEmail = (e) => {
     e.preventDefault();
     const email = form.current.user_email.value;
     const phone = form.current.phone_number.value;
-    const name = form.current.phone_number.value;
+    const name = form.current.user_name.value;
     const message = form.current.message.value;
 
     if(!email || !phone || !name ||!message){
@@ -29,18 +30,19 @@ const Contact = () => {
     }
   
     emailjs
-      .sendForm("service_63zbp6s", "template_nuxyp54", form.current, {
-        publicKey: "jzvu7aHQTAvWg_wTS",
-      })
-      .then(
-        () => {
-          form.current.reset()
-          console.log("sent message");
-        },
-        (error) => {
-          console.log("FAILED...", error.text);
-        }
-      );
+    .sendForm("service_63zbp6s", "template_nuxyp54", form.current, {
+      publicKey: "jzvu7aHQTAvWg_wTS",
+    })
+    .then(
+      () => {
+        form.current.reset();
+        setSuccess("Message sent successfully!");
+      },
+      (error) => {
+        setError("Failed to send message. Please try again.");
+        console.log("FAILED...", error.text);
+      }
+    );
   };
   return (
     <section id="ContactPage" className=" text-white h-auto min-h-screen mb-10">
@@ -50,11 +52,19 @@ const Contact = () => {
         <div className=" flex flex-col justify-center items-center py-20 gap-2">
           <h1 className="font-bold text-5xl">Contact</h1>
           <br />
-          <div>Feel free to contact me!</div>
+          <div>Contact me!</div>
         </div>
         <div className="grid justify-center items-center font-bold">
           <form className="grid gap-2 w-[75vw] sm:w-[50vw] lg:w-[25vw]" ref={form} onSubmit={sendEmail}>
-              {(error && error.includes("fill") && (<span className="text-red-500 text-sm">{error}</span>))}
+          {error && (
+            <span className="text-red-500 text-sm">{error}</span>
+          )}
+
+          {success && (
+            <span className="text-green-500 text-sm">
+              {success}
+            </span>
+          )}
             <div className="form-group">
               <label>Email</label>
               <input
@@ -75,7 +85,7 @@ const Contact = () => {
                 placeholder="123-456-7890"
               />
             </div>
-            {(error && error.includes("phone")) && (<span className="text-red-500 text-sm">{error}</span>)}
+            
         
 
             <div className="form-group">

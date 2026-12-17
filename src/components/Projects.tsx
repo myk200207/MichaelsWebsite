@@ -37,7 +37,7 @@ const Projects = () => {
             onClick={() =>
               handleShow(
                 "Personal Website",
-                "This is my third personal website that I created. I used vanilla javascript, css, html, and bootstrap for the first two, and I used react, shadcn, bootstrap, and tailwind for this third one.",
+                "This is the third version of my personal website. I built my first two websites using HTML, CSS, JavaScript, and Bootstrap. For this version, I expanded my skill set by incorporating React, Shadcn, and Tailwind CSS to create a more modern and responsive experience.",
                 "https://github.com/myk200207/personalwebsite"
               )
             }
@@ -48,8 +48,7 @@ const Projects = () => {
             onClick={() =>
               handleShow(
                 "UVA UTS Bus Route",
-                "I was able to develop a command-line user interface that allowed users to search for buses to get to certain stops." +
-                  " From the UVA's transit website, I was able to download a JSON file that contained the UVA buses, stops, and routes, and implement my logic to develop this app.",
+                "I developed a command-line application that allows users to search for bus routes and find buses that travel to specific stops. Using JSON data from UVA's transit website, I implemented the logic to process bus routes, stops, and schedules, making it easier for users to navigate the university's transit system.",
                 "https://github.com/myk200207/UVA-busline"
               )
             }
@@ -61,8 +60,7 @@ const Projects = () => {
             onClick={() =>
               handleShow(
                 "US Government Apportionment",
-                "For a class project, I developed a command-line user interface that enabled users to compare and see the number of seats each states would receive under the previously used congressional apportionment methods that were proposed by Jefferson, Hamilton, and Adams." +
-                  " This comparison showed how each methods would increase or decrease the number of state's representatives and thus showed how it would impact the states' and the bipartisans's influence and power",
+                "For a class project, I developed a command-line application that allows users to compare three historical congressional apportionment methods: Jefferson's, Hamilton's, and Adams's methods. The application demonstrates how each method distributes congressional seats among states and how those differences can affect state representation and political influence in the House of Representatives.",
                 "https://github.com/myk200207/Apportionment"
               )
             }
@@ -78,7 +76,7 @@ const Projects = () => {
             onClick={() =>
               handleShow(
                 "Wordle Game",
-                "I was able to make a replica of the game wordle using Java, JavaFx, Scenebuilder and Gradle. From building this project, I learn to better organize and componentize my codes.",
+                "I developed a replica of the popular Wordle game using Java, JavaFX, Scene Builder, and Gradle. Through this project, I strengthened my understanding of object-oriented programming and learned how to better organize and modularize code by breaking the application into reusable components.",
                 "https://github.com/myk200207/WordleReplica"
               )
             }
@@ -90,8 +88,7 @@ const Projects = () => {
             onClick={() =>
               handleShow(
                 "Uva Catalog",
-                "I was able to create a Uva Catalog for students to search for classes. I used UML diagram to set up blueprints for the projects and learned bi-directional relationships between each components. " +
-                  " This app was build with Java and gradle",
+                "I developed a course catalog application that allows UVA students to search for and explore available classes. I used UML diagrams to design the application's structure and gained experience implementing object-oriented programming concepts, particularly bidirectional relationships between classes. The application was built using Java and Gradle.",
                 "https://github.com/myk200207/UvaCatalog"
               )
             }

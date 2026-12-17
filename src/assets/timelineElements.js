@@ -33,7 +33,7 @@ const timelineElements = [
       location: "Alexandria, Virginia",
       description: "I was hired as a full-stack developer for SPA",
       buttonText: "Details",
-      date: "2023 - present",
+      date: "2023 - 2025",
       icon: spa,
       color: "yellow",
       tech: ["ASP.Net", "EntityFramework", "C#", "JavaScript", "Bootstrap", "Typescript", "HTML/CSS","SQL", "and more"],
