@@ -2,6 +2,7 @@
 import military from '../assets/USAF.jpg'
 import spa from '../assets/spa.png'
 import uva from '../assets/uva.png'
+import noblis from '../assets/noblis.jpeg'
 
 const timelineElements = [
     {
@@ -36,6 +37,18 @@ const timelineElements = [
       icon: spa,
       color: "yellow",
       tech: ["ASP.Net", "EntityFramework", "C#", "JavaScript", "Bootstrap", "Typescript", "HTML/CSS","SQL", "and more"],
+    },
+    {
+      id: 4,
+      title: "Noblis",
+      location: "Reston, Virginia",
+      description: "Fullstack developer for Noblis",
+      buttonText: "Details",
+      date: "2025 - present",
+      icon: noblis,
+      color: "yellow",
+      tech: ["JavaScript", "Typescript", "Python", "Tailwind", "Postgres", "PGVector", "Ollama", "AWS gov cloud", 
+      "FastAPI","Minio", "Moto"],
     },
    
   ];

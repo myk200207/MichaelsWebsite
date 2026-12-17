@@ -93,7 +93,7 @@ const Skills = () => {
               </div>
               <div>
                 <p className="px-6">
-                  My first job mainly entailed fullstack development using
+                  My first job mainly utilized fullstack development using
                   javascript. I have developed numerous websites that enabled
                   government clients to record and manage their personnel,
                   projects, teams, organizations, and finances. After my first
